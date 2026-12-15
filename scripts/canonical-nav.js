@@ -5,7 +5,7 @@
   window.__TDS_CANONICAL_NAV_V2__ = true;
 
   var MOBILE_MAX = 1100;
-  var WHATSAPP_URL = 'https://wa.me/27780336394?text=Hi%20TeleDoctorSA%2C%20please%20may%20you%20contact%20me%3F%20Thanks.';
+  var WHATSAPP_URL = 'https://wa.me/27760336394?text=Hi%20TeleDoctorSA%2C%20please%20may%20you%20contact%20me%3F%20Thanks.';
   var FACEBOOK_URL = 'https://www.facebook.com/DrMukudu/';
   var INSTAGRAM_URL = 'https://www.instagram.com/drmukudu_andpartners/';
 
@@ -811,7 +811,7 @@
             '<div class="tds-contact-header"><div class="tds-contact-title">Get in touch</div><div class="tds-contact-subtitle">Choose your preferred contact method</div></div>' +
             '<div class="tds-contact-options">' +
               '<a class="tds-contact-option" href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer"><span class="tds-contact-icon">WA</span><span><span class="tds-contact-name">WhatsApp</span><span class="tds-contact-desc">Chat with the TeleDoctorSA team</span></span></a>' +
-              '<a class="tds-contact-option" href="tel:+27698317264"><span class="tds-contact-icon">TEL</span><span><span class="tds-contact-name">Call</span><span class="tds-contact-desc">069 831 7264</span></span></a>' +
+              '<a class="tds-contact-option" href="tel:+27760336394"><span class="tds-contact-icon">TEL</span><span><span class="tds-contact-name">Call</span><span class="tds-contact-desc">076 033 6394</span></span></a>' +
               '<a class="tds-contact-option" href="mailto:info@teledoctorsa.co.za"><span class="tds-contact-icon">@</span><span><span class="tds-contact-name">Email</span><span class="tds-contact-desc">info@teledoctorsa.co.za</span></span></a>' +
             '</div>' +
           '</div>' +
@@ -822,7 +822,7 @@
             '<a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer">WhatsApp</a>' +
             '<a href="' + FACEBOOK_URL + '" target="_blank" rel="noopener noreferrer">Facebook</a>' +
             '<a href="' + INSTAGRAM_URL + '" target="_blank" rel="noopener noreferrer">Instagram</a>' +
-            '<a href="tel:+27698317264">Call</a>' +
+            '<a href="tel:+27760336394">Call</a>' +
           '</div>' +
         '</div>' +
       '</div>';

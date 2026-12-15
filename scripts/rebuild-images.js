@@ -78,12 +78,12 @@
   loadStyleOnce('tds-mobile-navigation-refinement', '/styles/mobile-navigation.css?v=' + release);
   loadStyleOnce('tds-home-experience-refinement', '/styles/home-experience.css?v=' + release);
   loadOnce('tds-rebuild-images-core-loader', '/scripts/rebuild-images-core.js?v=20261019-ecg-layout');
-  loadOnce('tds-canonical-nav-loader', '/scripts/canonical-nav.js?v=' + release);
+  loadOnce('tds-canonical-nav-loader', '/scripts/canonical-nav.js?v=20261215-contact');
   loadOnce('tds-nav-back-controls-loader', '/scripts/nav-back-controls.js?v=' + release);
   loadOnce('tds-nav-brand-icons-loader', '/scripts/nav-brand-icons.js?v=' + release);
   loadOnce('tds-footer-full-bleed-guard-loader', '/scripts/footer-full-bleed-guard.js?v=' + release);
   // One minimal brand footer for every public page using this shared loader.
   loadStyleOnce('tds-unified-footer-style', '/styles/unified-footer.css?v=20261015-navfix1');
-  loadOnce('tds-canonical-footer-loader', '/scripts/canonical-footer.js?v=20261019-app-refresh');
+  loadOnce('tds-canonical-footer-loader', '/scripts/canonical-footer.js?v=20261215-contact');
 })();
 

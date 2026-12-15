@@ -4,7 +4,7 @@
   var page = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
   if (page !== 'index.html') return;
 
-  var bookingUrl = 'https://wa.me/27780336394?text=Hello%20TeleDoctorSA%2C%20I%20would%20like%20to%20book%20a%20consultation.';
+  var bookingUrl = 'https://wa.me/27760336394?text=Hello%20TeleDoctorSA%2C%20I%20would%20like%20to%20book%20a%20consultation.';
 
   var slides = [
     {

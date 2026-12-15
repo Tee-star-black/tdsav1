@@ -99,7 +99,7 @@
             const reference = escapeHtml(result.leadId || '');
             const responseWindow = escapeHtml(result.responseWindow || 'within one business day');
             const nextStep = escapeHtml(result.nextStep || `TeleDoctorSA will follow up by ${preferredContactLabel(payload.preferredContact)}.`);
-            const whatsappUrl = escapeHtml((result.support && result.support.whatsappUrl) || 'https://api.whatsapp.com/send/?phone=27780336394&text=Hello%20TeleDoctorSA,%20I%20just%20submitted%20an%20enquiry%20and%20would%20like%20to%20share%20more%20details.&type=phone_number&app_absent=0');
+            const whatsappUrl = escapeHtml((result.support && result.support.whatsappUrl) || 'https://api.whatsapp.com/send/?phone=27760336394&text=Hello%20TeleDoctorSA,%20I%20just%20submitted%20an%20enquiry%20and%20would%20like%20to%20share%20more%20details.&type=phone_number&app_absent=0');
             const contactEmail = escapeHtml((result.support && result.support.email) || 'info@teledoctorsa.co.za');
 
             formStatus.className = 'form-status is-visible is-success';
@@ -439,7 +439,7 @@
 <strong>Registration:</strong> Health Professions Council of South Africa (HPCSA)<br>
                             <strong>Address:</strong> 29 Landor Street, Tulisa Park, Johannesburg, 2197<br>
                             <strong>Email:</strong> info@teledoctorsa.co.za<br>
-                            <strong>Phone:</strong> +27 78 033 6394
+                            <strong>Phone:</strong> 076 033 6394
                         </p>
 
                         <h3 style="color: var(--deep-navy); margin: 24px 0 16px; font-size: 1.3rem;">Healthcare Services</h3>
@@ -615,7 +615,7 @@
                         <h3 style="color: var(--deep-navy); margin: 24px 0 16px; font-size: 1.3rem;">How to Cancel</h3>
                         <ul style="margin-left: 24px; margin-bottom: 16px;">
                             <li style="margin-bottom: 8px;">Log into your patient portal and cancel the appointment</li>
-                            <li style="margin-bottom: 8px;">Call our office at +27 78 033 6394</li>
+                            <li style="margin-bottom: 8px;">Call our office at 076 033 6394</li>
                             <li style="margin-bottom: 8px;">Email us at appointments@teledoctorsa.co.za</li>
                         </ul>
 

@@ -35,7 +35,7 @@ try {
           const chapters = document.querySelector('.app-chapter-list');
           const features = document.querySelector('.app-chapter-features');
           const capability = features?.querySelector('.app-capability');
-          const contact = document.querySelector('#tds-canonical-footer a[href="tel:+27698317264"]');
+          const contact = document.querySelector('#tds-canonical-footer a[href="tel:+27760336394"]');
           if (!hero || !nav || !headline || !overview || !heroGrid || !chapters || !features || !capability || !contact) {
             return { error: 'Required patient-portal layout element missing' };
           }
@@ -63,7 +63,7 @@ try {
             mojibake: /Â©|Â·|â€”|â€™|�/.test(document.body.innerText),
             primaryDemo: !!hero.querySelector('a[href="https://demo-patient.teledoctorsa.co.za/"]'),
             guidedDemo: !!hero.querySelector('a[href="#book-demo"]'),
-            phoneLink: !!hero.querySelector('a[href="tel:+27698317264"]'),
+            phoneLink: !!hero.querySelector('a[href="tel:+27760336394"]'),
             leadForm: !!document.querySelector('#appDemoForm[action="/api/leads.php"]'),
             duplicatedGenericVisual: document.querySelectorAll('.tds-rescued-visual').length
           };

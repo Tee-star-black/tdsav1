@@ -7,7 +7,7 @@
 
   var button = form.querySelector('button[type="submit"]');
   var actionUrl = form.getAttribute('action') || '/api/leads.php';
-  var fallbackWhatsApp = 'https://wa.me/27780336394?text=Hello%20TeleDoctorSA%2C%20I%20would%20like%20to%20book%20an%20app%20demo.';
+  var fallbackWhatsApp = 'https://wa.me/27760336394?text=Hello%20TeleDoctorSA%2C%20I%20would%20like%20to%20book%20an%20app%20demo.';
 
   function value(name) {
     var field = form.elements.namedItem(name);

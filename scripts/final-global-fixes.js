@@ -19,7 +19,7 @@
 
   if (!window.__TDS_GLOBAL_V2__ && !document.querySelector('script[data-tds-global-runtime]')) {
     var script = document.createElement('script');
-    script.src = '/scripts/rebuild-images.js?v=20260909';
+    script.src = '/scripts/rebuild-images.js?v=20261215-contact';
     script.setAttribute('data-tds-global-runtime', '');
     document.head.appendChild(script);
   }

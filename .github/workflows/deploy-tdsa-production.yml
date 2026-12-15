@@ -30,6 +30,7 @@ jobs:
           php -l api/leads.php
           node --check scripts/app-demo.js
           node scripts/verify-app-demo.mjs
+          node scripts/verify-nav-sitewide.mjs
 
       - name: Assemble webroot release without private build files
         shell: bash

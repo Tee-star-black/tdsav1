@@ -5,7 +5,7 @@
   window.__TDS_SITE_EXPERIENCE_V2__ = true;
 
   var MOBILE_MAX = 900;
-  var WHATSAPP_URL = 'https://wa.me/27780336394?text=Hi%20TeleDoctorSA%2C%20please%20may%20you%20contact%20me%3F%20Thanks.';
+  var WHATSAPP_URL = 'https://wa.me/27760336394?text=Hi%20TeleDoctorSA%2C%20please%20may%20you%20contact%20me%3F%20Thanks.';
   var FACEBOOK_URL = 'https://www.facebook.com/DrMukudu/';
   var INSTAGRAM_URL = 'https://www.instagram.com/drmukudu_andpartners/';
 
@@ -712,7 +712,7 @@
         '<a class="tds-social-link" href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer" aria-label="TeleDoctorSA on WhatsApp">' + svgIcon('whatsapp') + '</a>' +
         '<a class="tds-social-link" href="' + FACEBOOK_URL + '" target="_blank" rel="noopener noreferrer" aria-label="TeleDoctorSA on Facebook">' + svgIcon('facebook') + '</a>' +
         '<a class="tds-social-link" href="' + INSTAGRAM_URL + '" target="_blank" rel="noopener noreferrer" aria-label="TeleDoctorSA on Instagram">' + svgIcon('instagram') + '</a>' +
-        '<a class="tds-social-link" href="tel:+27780336394" aria-label="Call TeleDoctorSA">' + svgIcon('phone') + '</a>' +
+        '<a class="tds-social-link" href="tel:+27760336394" aria-label="Call TeleDoctorSA">' + svgIcon('phone') + '</a>' +
         '<a class="tds-social-link" href="mailto:info@teledoctorsa.co.za" aria-label="Email TeleDoctorSA">' + svgIcon('mail') + '</a>' +
       '</div>';
 
@@ -888,7 +888,7 @@
               '<a class="tds-footer-social-link" href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">' + svgIcon('whatsapp') + '</a>' +
               '<a class="tds-footer-social-link" href="' + FACEBOOK_URL + '" target="_blank" rel="noopener noreferrer" aria-label="Facebook">' + svgIcon('facebook') + '</a>' +
               '<a class="tds-footer-social-link" href="' + INSTAGRAM_URL + '" target="_blank" rel="noopener noreferrer" aria-label="Instagram">' + svgIcon('instagram') + '</a>' +
-              '<a class="tds-footer-social-link" href="tel:+27780336394" aria-label="Call TeleDoctorSA">' + svgIcon('phone') + '</a>' +
+              '<a class="tds-footer-social-link" href="tel:+27760336394" aria-label="Call TeleDoctorSA">' + svgIcon('phone') + '</a>' +
               '<a class="tds-footer-social-link" href="mailto:info@teledoctorsa.co.za" aria-label="Email TeleDoctorSA">' + svgIcon('mail') + '</a>' +
             '</div>' +
           '</div>' +
@@ -904,8 +904,8 @@
           '<div class="tds-footer-column">' +
             '<h3>Contact</h3>' +
             '<div class="tds-footer-list">' +
-              '<a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer">WhatsApp: +27 78 033 6394</a>' +
-              '<a href="tel:+27780336394">Phone: +27 78 033 6394</a>' +
+              '<a href="' + WHATSAPP_URL + '" target="_blank" rel="noopener noreferrer">WhatsApp: 076 033 6394</a>' +
+              '<a href="tel:+27760336394">Phone: 076 033 6394</a>' +
               '<a href="mailto:info@teledoctorsa.co.za">info@teledoctorsa.co.za</a>' +
               '<span>29 Landor Street, Tulisa Park, Johannesburg, 2197</span>' +
             '</div>' +

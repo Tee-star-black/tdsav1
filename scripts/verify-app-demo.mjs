@@ -22,7 +22,7 @@ for (const [name, page] of [['/app', canonical], ['/app.html', legacy]]) {
   assert.doesNotMatch(page, /<em\b|Playfair Display|app-arrival-phone|app-portal-window|Illustrative layout, not an actual patient record/i, name);
   assert.equal((page.match(/class="app-chapter"/g) || []).length, 3, name + ' has three feature groups');
   assert.equal((page.match(/class="app-capability"/g) || []).length, 6, name + ' has six unboxed details');
-  assert.match(page, /href="tel:\+27698317264"/, name);
+  assert.match(page, /href="tel:\+27760336394"/, name);
   assert.match(page, /\/styles\/app-editorial\.css/, name);
   assert.doesNotMatch(page, /Â©|Â·|â€”|â€™|�/, name);
   assert.match(page, /https:\/\/demo-patient\.teledoctorsa\.co\.za\//, name);
